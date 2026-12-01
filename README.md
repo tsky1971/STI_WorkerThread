@@ -1,60 +1,70 @@
 # STI_WorkerThread
 
 git und git-lfs sind installiert!
-
+```
 git clone https://github.com/tsky1971/STI_WorkerThread.git
+```
 
-=============================================================================
-C/C++
-=============================================================================
-Windows Vorbereitungen:
+## C/C++
 
+### Windows Vorbereitungen:
+```
 git clone https://github.com/microsoft/vcpkg
+
 .\vcpkg\bootstrap-vcpkg.bat
+
 .\vcpkg\vcpkg install pthreads:x64-windows
 
 cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_TOOLCHAIN_FILE=C:\Pfad\zu\vcpkg\scripts\buildsystems\vcpkg.cmake
 
 cmake --build build --config Release
+```
 
-=============================================================================
-Linux Vorbereitungen:
-
+#### Linux Vorbereitungen:
+```
 sudo apt update
+
 sudo apt install -y build-essential cmake
 
 cmake -S . -B build
+
 cmake --build build -j
+```
 
-=============================================================================
 
-C++ Kompilieren:
+## C++ Kompilieren:
+```
 g++ -o mainCpp main.cpp -std=c++11
+```
 
-=============================================================================
-Java - Vorbereitungen für JDK schon erledigt.
-=============================================================================
-JAVA Kompilieren:
+# Java - Vorbereitungen für JDK schon erledigt.
 
+## JAVA Kompilieren:
+```
 javac Main.java Worker.java
+
 java Main
+```
 
-oder wenn man das Kompilat wiederverwenden will:
-
+## oder wenn man das Kompilat wiederverwenden will:
+```
 jar cvf STI_workterthread.jar *.class
+```
 
-# 'm': Fügt Manifest-Informationen hinzu
+### 'm': Fügt Manifest-Informationen hinzu
+```
 jar cvfm STI_workterthread.jar Manifest.txt *.class
+```
 
-# Führt das Programm über das erstellte JAR-Archiv aus
+### Führt das Programm über das erstellte JAR-Archiv aus
+```
 java -jar STI_workterthread.jar
+```
 
-=============================================================================
-Die Skripte haben unter Linux ggf. kein gesetztes executable bit. Dann:
-
+# Die Skripte haben unter Linux ggf. kein gesetztes executable bit. Dann:
+```
 sudo chmod +x *.sh
-
-=============================================================================
+```
 
 ## Getting started
 
