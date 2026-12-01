@@ -1,4 +1,12 @@
 # STI_WorkerThread
+
+git und git-lfs sind installiert!
+
+git clone https://github.com/tsky1971/STI_WorkerThread.git
+
+=============================================================================
+C/C++
+=============================================================================
 Windows Vorbereitungen:
 
 git clone https://github.com/microsoft/vcpkg
@@ -9,8 +17,9 @@ cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_TOOLCHAIN_FILE=C:\
 
 cmake --build build --config Release
 
-
+=============================================================================
 Linux Vorbereitungen:
+
 sudo apt update
 sudo apt install -y build-essential cmake
 
@@ -22,9 +31,11 @@ cmake --build build -j
 C++ Kompilieren:
 g++ -o mainCpp main.cpp -std=c++11
 
-
-
+=============================================================================
+Java - Vorbereitungen für JDK schon erledigt.
+=============================================================================
 JAVA Kompilieren:
+
 javac Main.java Worker.java
 java Main
 
@@ -38,7 +49,12 @@ jar cvfm STI_workterthread.jar Manifest.txt *.class
 # Führt das Programm über das erstellte JAR-Archiv aus
 java -jar STI_workterthread.jar
 
+=============================================================================
+Die Skripte haben unter Linux ggf. kein gesetztes executable bit. Dann:
 
+sudo chmod +x *.sh
+
+=============================================================================
 
 ## Getting started
 
